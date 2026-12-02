@@ -7,8 +7,8 @@ local Lighting = game:GetService("Lighting")
 
 local LocalPlayer = Players.LocalPlayer
 
-local ALLOWED_PLACE_ID = 105527962898452
-if game.PlaceId ~= ALLOWED_PLACE_ID then
+local ALLOWED_UNIVERSE_ID = 10769857262
+if game.GameId ~= ALLOWED_UNIVERSE_ID then
     LocalPlayer:Kick("This script only works on Realistic Home Defense!")
     return
 end
